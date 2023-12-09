@@ -1,3 +1,3 @@
 # Dirge wiki
 
-Welcome to the Dirge Of Cerberus Research Team wiki !
+Welcome to the Dirge Of Cerberus Research wiki !
