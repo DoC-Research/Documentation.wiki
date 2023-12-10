@@ -14,7 +14,8 @@
    </details>
 
 * Guides and Research
-   * [Guide placeholder 1]()
-   * [Guide placeholder 2]()
+   * [[Guide] Importing and exporting text data into the game]()
+   * [[Guide] Unpacking and repacking FMV archive files]()
+   * [[Guide] Rebuilding PS2 iso with modified files]()
    * [Research info placeholder 1]()
    * [Research info placeholder 2]()
