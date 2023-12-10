@@ -20,5 +20,4 @@
    * [Rebuilding Game iso with modified files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files)
 
 * Research
-   * [Research info placeholder 1]()
-   * [Research info placeholder 2]()
+   * [Encryption and Decryption algorithms](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Encryption-and-Decryption-algorithms)
