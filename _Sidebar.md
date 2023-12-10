@@ -1,4 +1,4 @@
-* [Home](https://github.com/LR-Research-Team/Datalog/wiki)
+* [Home](https://github.com/DoC-Research/Documentation/wiki)
 * File Formats  
    <details>
    <summary>Archive Formats</summary>
