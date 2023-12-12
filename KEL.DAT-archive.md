@@ -1,4 +1,4 @@
-This is the main archive file that contains all of the game's data and has a paired FILELIST.BIN file that contains all of the necessary information for each file in the archive. the FILELIST file structure is the only thing that you would need to know if you want to unpack or repack the files from the KEL.DAT file and so only the structs for the filelist file is given here.
+This is the main archive file that contains all of the game's data files. the archive has a paired FILELIST.BIN file that contains all of the necessary information for each file within the archive. the FILELIST file structure is the only thing that you would need to know if you want to unpack or repack the files from the KEL.DAT file and so only the structs for the filelist is given here.
 
 #### Filelist Header section
 | Offset | Size | Type | Description |
