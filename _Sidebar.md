@@ -3,7 +3,7 @@
    <details>
    <summary>Archive Formats</summary>
 
-   * [KEL archive](https://github.com/DoC-Research/Documentation/wiki/KEL-archive)
+   * [KEL archive](https://github.com/DoC-Research/Documentation/wiki/KEL-DAT-archive)
    * [FMV archives](https://github.com/DoC-Research/Documentation/wiki/FMV-archives)
    </details>
 
