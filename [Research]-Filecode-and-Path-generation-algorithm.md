@@ -9,7 +9,9 @@ The algorithm works by first getting the 32bit binary value of the filecode and 
 - ``event`` folder's text bin and script class files
 - ``zone`` folder's text bin and script class files
 
-## ``event`` folder
+## movie folder
 Info will be added soon
-## ``zone`` folder
+## event folder
+Info will be added soon
+## zone folder
 Info will be added soon
