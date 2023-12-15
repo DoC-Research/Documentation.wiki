@@ -1,6 +1,6 @@
 First off majority of the credits goes to [Shademp](https://github.com/Shademp) for researching this format and for teaching me the decryption method.
 
-All of the text bin files in this game are encrypted by default. use my DoCTextTool's decryption function for decrypting the file to reveal the offsets correctly.
+All of the text bin files in this game are encrypted by default. use the DoCCryptTool's (yet to be released) decryption function for decrypting the file to reveal the offsets correctly.
 
 The files when in encrypted state, always begin with this following header: 
 <br>``45 90 AF F9 B7 47 F6 94``
