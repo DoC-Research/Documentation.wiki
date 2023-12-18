@@ -33,9 +33,9 @@ Here is how a single decompressed file info string from a chunk looks like:
 The ```:``` is used to separate the data into multiple parts.
 | Value | Info | Description |
 | --- | --- | --- |
-| 0x64 | File Position in the KEL.DAT file | Multiply the converted value with 0x800 | 
-| 0x1000 | Uncompressed file size | Actual file size |
-| 0x2F5 | Compressed file size | Size of the file when its zlib compressed, this is the size of the file when stored in the archive |
+| 0x44E9 | File Position in the KEL.DAT file | Multiply the converted value with 0x800 | 
+| 0x1C50 | Uncompressed file size | Actual file size |
+| 0x1C5B | Compressed file size | Size of the file when its zlib compressed, this is the size of the file when stored in the archive |
 | data/etc/kelerr.bin | Virtual file path | The virtual file path string, most of file info strings will not have this data  |
 
 The files inside the KEL.DAT archive are compressed with zlib compression while few of the files aren't compressed. if the uncompressed and the compressed values given in the info string is similar, then that file is not compressed in the archive. 
