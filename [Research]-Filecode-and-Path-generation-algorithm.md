@@ -115,7 +115,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 5-bits | SubType2 | Values found so far were 0, 1 and 25 |
 | 3-bits | Index | Has to be parsed as a filename indicator |
 <br>
-The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
+The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 groups would be under the SubType group.
 
 ### SubType - 0 group
 
@@ -152,7 +152,6 @@ Take a look at a filecode for a file path that belongs to this SubType2:
 | 00001100 | 000001100100 | 0000 | 00001 | 000 |
 | 12 | 100 | 0 | 1 | 0 |
 | Type | ev folder number | SubType | SubType2 | Index |
-<br>
 
 ### SubType - 1 group
 
@@ -181,6 +180,15 @@ The following applies when the SubType2 value is 1. this SubType2 value occurs i
 
 Take a look at a filecode for a file path that belongs to this SubType2:
 
+**Filepath:** `` event/scene/ev2014/string08.bin ``
+<br>**Filecode:** ``209576200``
+<br>**FileCode in binary:** ``00001100011111011110000100001000``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 00001 | 000 |
+| 12 | 2014 | 1 | 1 | 0 |
+| Type | ev folder number | SubType | SubType2 | Index |
+
 #### SubType2 - 25 group
 The following applies when the SubType2 value is 25.
 
@@ -206,7 +214,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 5-bits | SubType2 | Values found so far were 0 and 2 |
 | 4-bits | Index | Has to be parsed as a filename indicator |
 <br>
-The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
+The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 groups would be under the SubType group.
 
 ### SubType - 0 group
 
