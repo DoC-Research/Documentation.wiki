@@ -75,7 +75,7 @@ The index values will roughly indicate the name of the files present in the numb
 | 5 | string_fr.bin |
 | 6 | string_gr.bin |
 
-For understanding this better, lets take the filecodes of the following files below:
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
 
 **Filepath:** `` movie/034/string_jp.bin ``
 <br>**Filecode:** ``87171072``
