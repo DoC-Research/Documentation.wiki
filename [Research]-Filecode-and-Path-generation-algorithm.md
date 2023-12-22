@@ -106,10 +106,10 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 5 | 2 | 34 | 2 |
 | Type | SubType | Folder Number | Index |
 
-## event folder
+## event root folder
 Info will be added soon
 
-## zone folder
+## zone root folder
 | Value | Info | Description |
 | --- | --- | --- |
 | 8-bits | Type | Root folder value is 6, for all files inside this folder | 
