@@ -107,14 +107,79 @@ For understanding this better, take a look at how some of the filecodes for the 
 | Type | SubType | Folder Number | Index |
 
 ## event root folder
-Info will be added soon
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Type | Root folder value is 12, for all files inside this folder | 
+| 12-bits | ev folder number | The ev folder's number where the file is present |
+| 4-bits | SubType | Values found so far were 0 and 1 |
+| 5-bits | SubType2 | Values found so far were 0, 1 and 25 |
+| 3-bits | Index | Has to be parsed as a filename indicator |
+<br>
+The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
+
+### SubType 0 group
+
+#### SubType2 0 group
+The following applies when the SubType2 value is 0.
+
+The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
+| Index | File Name |
+| --- | --- |
+| 0 | scr000.class |
+| 1 | scr001.class |
+| 2 | scr002.class |
+| 3 | scr003.class | 
+| 4 | scr004.class | 
+| 5 | scr005.class |
+| 6 | scr006.class |
+| 7 | scr007.class |
+
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+#### SubType2 1 group
+The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a scr008.class file.
+| Index | File Name |
+| --- | --- |
+| 0 | scr008.class |
+
+Take a look at a filecode for a file path that belongs to this SubType2:
+
+### SubType 1 group
+
+#### SubType2 0 group
+The following applies when the SubType2 value is 0.
+
+The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
+| Index | File Name |
+| --- | --- |
+| 0 | string.bin |
+| 1 | string01.bin|
+| 2 | string02.bin |
+| 3 | string03.bin | 
+| 4 | string04.bin | 
+| 5 | string05.bin |
+| 6 | string06.bin |
+| 7 | string07.bin |
+
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+#### SubType2 1 group
+The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a string08.bin file.
+| Index | File Name |
+| --- | --- |
+| 0 | string08.bin |
+
+Take a look at a filecode for a file path that belongs to this SubType2:
+
+#### SubType2 25 group
+The following applies when the SubType2 value is 25.
 
 ## zone root folder
 | Value | Info | Description |
 | --- | --- | --- |
 | 8-bits | Type | Root folder value is 6, for all files inside this folder | 
 | 8-bits | z folder number | The z folder's number where the file is present |
-| 7-bits | SubType | Values found so far was 0 |
+| 7-bits | SubType | Value found so far was 0 |
 | 5-bits | SubType2 | Values found so far were 0 and 2 |
 | 4-bits | Index | Has to be parsed as a filename indicator |
 <br>
@@ -125,7 +190,7 @@ The Index value has to be parsed as a filename indicator according to the SubTyp
 #### SubType2 0 group
 The following applies when the SubType2 value is 0.
 
-The table below contains a list of index values that correspond to a filename belonging to this SubType2.
+The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
 | Index | File Name |
 | --- | --- |
 | 2 | gmap.class |
@@ -153,9 +218,9 @@ For understanding this better, take a look at how some of the filecodes for the 
 | Type | z folder number | SubType | SubType2 | Index |
 
 #### SubType2 2 group
-The following applies when the SubType2 value is 25.
+The following applies when the SubType2 value is 2.
 
-The table below contains a list of index values that correspond to a filename belonging to this SubType2.
+The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
 | Index | File Name |
 | --- | --- |
 | 0 | gmap_str_jp.bin |
