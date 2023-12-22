@@ -114,14 +114,15 @@ Info will be added soon
 | --- | --- | --- |
 | 8-bits | Type | Root folder value is 6, for all files inside this folder | 
 | 8-bits | z folder number | The z folder's number where the file is present |
-| 7-bits | SubType | Values found so far were 0 and 1 |
-| 5-bits | SubType2 | Values found so far were 0 and 25 |
+| 7-bits | SubType | Values found so far was 0 |
+| 5-bits | SubType2 | Values found so far were 0 and 2 |
 | 4-bits | Index | Has to be parsed as a filename indicator |
 <br>
-The Index value has to be parsed as a filename indicator according to the SubType and SubType2's decimal values. do note that the SubType2 group would fall under the main SubType group.
+The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
 
 ### SubType 0 group
 
+#### SubType2 0 group
 The following applies when the SubType2 value is 0.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2.
@@ -151,8 +152,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 6 | 130 | 0 | 0 | 3 |
 | Type | z folder number | SubType | SubType2 | Index |
 
-### SubType 1 group
-
+#### SubType2 2 group
 The following applies when the SubType2 value is 25.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2.
@@ -165,4 +165,36 @@ The table below contains a list of index values that correspond to a filename be
 | 4 | gmap_str_sp.bin | 
 | 5 | gmap_str_fr.bin |
 | 6 | gmap_str_gr.bin |
+<br>
+
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+**Filepath:** `` zone/locale/z130/gmap_str_jp.bin ``
+<br>**Filecode:** ``109183008``
+<br>**FileCode in binary:** ``00000110100000100000000000100000``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00010 | 0000 |
+| 6 | 130 | 0 | 2 | 0 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/locale/z130/gmap_str_us.bin ``
+<br>**Filecode:** ``109183009``
+<br>**FileCode in binary:** ``00000110100000100000000000100001``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00010 | 0001 |
+| 6 | 130 | 0 | 2 | 1 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/locale/z130/gmap_str_uk.bin ``
+<br>**Filecode:** ``109183010``
+<br>**FileCode in binary:** ``00000110100000100000000000100010``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00010 | 0010 |
+| 6 | 130 | 0 | 2 | 2 |
+| Type | z folder number | SubType | SubType2 | Index |
 <br>
