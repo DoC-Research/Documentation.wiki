@@ -19,7 +19,7 @@ The amount of bits required to get a specific decimal value can vary depending o
 
 The remaining bits after the SubType bits will have to be parsed in a specific order according to the SubType's decimal value.
 <br>
-### SubType  0
+### SubType - 0 group
 If the SubType value is 0, then the following parsing order has to be applied for the bits after the first 12 bits:
 | Bits | Value |
 | --- | --- |
@@ -36,7 +36,7 @@ This SubType value is used for the `` movie/mantle.pss `` file.
 | 5 | 0 | 0 | 0 |
 <br>
 
-### SubType 1 group
+### SubType - 1 group
 If the SubType value is 1, then the following parsing order has to be applied for the bits after the first 12 bits:
 | Value | Info | Description |
 | --- | --- | --- |
@@ -57,7 +57,7 @@ For understanding this better lets take the filecode for the file:
 | Type | SubType | Index | Folder Number |
 <br>
 
-### SubType 2 group
+### SubType - 2 group
 If the SubType value is 2, then the following parsing order has to be applied for the bits after the first 12 bits:
 | Value | Info | Description |
 | --- | --- | --- |
@@ -117,9 +117,9 @@ For understanding this better, take a look at how some of the filecodes for the 
 <br>
 The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
 
-### SubType 0 group
+### SubType - 0 group
 
-#### SubType2 0 group
+#### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
@@ -136,7 +136,7 @@ The table below contains a list of index values that correspond to a filename be
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
 
-#### SubType2 1 group
+#### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a scr008.class file.
 | Index | File Name |
 | --- | --- |
@@ -144,9 +144,19 @@ The following applies when the SubType2 value is 1. this SubType2 value occurs i
 
 Take a look at a filecode for a file path that belongs to this SubType2:
 
-### SubType 1 group
+**Filepath:** `` event/scene/ev0100/scr008.class ``
+<br>**Filecode:** ``201736200``
+<br>**FileCode in binary:** ``00001100000001100100000000001000``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 000001100100 | 0000 | 00001 | 000 |
+| 12 | 100 | 0 | 1 | 0 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
 
-#### SubType2 0 group
+### SubType - 1 group
+
+#### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
@@ -163,7 +173,7 @@ The table below contains a list of index values that correspond to a filename be
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
 
-#### SubType2 1 group
+#### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a string08.bin file.
 | Index | File Name |
 | --- | --- |
@@ -171,7 +181,7 @@ The following applies when the SubType2 value is 1. this SubType2 value occurs i
 
 Take a look at a filecode for a file path that belongs to this SubType2:
 
-#### SubType2 25 group
+#### SubType2 - 25 group
 The following applies when the SubType2 value is 25.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
@@ -198,9 +208,9 @@ For understanding this better, take a look at how some of the filecodes for the 
 <br>
 The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 group would be under the SubType group.
 
-### SubType 0 group
+### SubType - 0 group
 
-#### SubType2 0 group
+#### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
@@ -230,7 +240,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 6 | 130 | 0 | 0 | 3 |
 | Type | z folder number | SubType | SubType2 | Index |
 
-#### SubType2 2 group
+#### SubType2 - 2 group
 The following applies when the SubType2 value is 2.
 
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
