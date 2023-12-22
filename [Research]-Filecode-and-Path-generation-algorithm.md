@@ -6,18 +6,18 @@ For most of the files, there won't be a virtual path given in the filelist and s
 The algorithm works by first getting the 32bit binary form of the filecode and parses the bits in specific amounts to get some decimal values. these values hold all of the necessary info by which the virtual path is generated at runtime by the game. 
 
 The amount of bits required to get a specific decimal value can vary depending on which root folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the main root folder of the file. anything after that is subject to change according to the sub folders or the file type.
-<br><br>As of now only the following file's filecode parsing info is given in this page:
+<br><br>As of now only the following directories's filecode parsing info is given in this page:
 - ``movie`` folder files
 - ``event`` folder's text bin and script class files
 - ``zone`` folder's text bin and script class files
 
-## movie folder
+## movie root folder
 | Value | Info | Description |
 | --- | --- | --- |
-| 8-bits | Type | Always 5 decimal value, for all files inside this folder | 
-| 4-bits | SubType | Can be 0, 1 or 2 decimal values |
+| 8-bits | Type | Root folder value is 5, for all files inside this folder | 
+| 4-bits | SubType | Can be 0, 1 or 2 values |
 
-The remaining bits after the SubType will have to be parsed in a specific order according to the SubType's decimal value.
+The remaining bits after the SubType bits will have to be parsed in a specific order according to the SubType's decimal value.
 <br>
 ### SubType  0
 If the SubType value is 0, then the following parsing order has to be applied for the bits after the first 12 bits:
@@ -36,11 +36,11 @@ This SubType value is used for the `` movie/mantle.pss `` file.
 | 5 | 0 | 0 | 0 |
 <br>
 
-### SubType 1
+### SubType 1 group
 If the SubType value is 1, then the following parsing order has to be applied for the bits after the first 12 bits:
 | Value | Info | Description |
 | --- | --- | --- |
-| 12-bits | Index | Index of the file |
+| 12-bits | Index | Can also be considered as a filename indicator for this SubType |
 | 8-bits | Folder number | the folder number where the file is present |
 
 This SubType value is used for the ``string.bin`` files present inside the numbered subfolders. 
@@ -57,15 +57,15 @@ For understanding this better lets take the filecode for the file:
 | Type | SubType | Index | Folder Number |
 <br>
 
-### SubType 2
+### SubType 2 group
 If the SubType value is 2, then the following parsing order has to be applied for the bits after the first 12 bits:
 | Value | Info | Description |
 | --- | --- | --- |
-| 8-bits | Folder number | the folder number where the file is present |
-| 12-bits | Index | Index of the file |
+| 8-bits | Folder number | The folder number where the file is present |
+| 12-bits | Index | A Filename indicator |
 
-The index values will roughly indicate the name of the files present in the numbered folder:
-| Index | Name |
+The index value indicates the name of a file that is present in the numbered folder. the table below contains a list of index values that correspond to a filename belonging to this SubType.
+| Index | File Name |
 | --- | --- |
 | 0 | string_jp.bin |
 | 1 | string_us.bin |
@@ -108,5 +108,61 @@ For understanding this better, take a look at how some of the filecodes for the 
 
 ## event folder
 Info will be added soon
+
 ## zone folder
-Info will be added soon
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Type | Root folder value is 6, for all files inside this folder | 
+| 8-bits | z folder number | The z folder's number where the file is present |
+| 7-bits | SubType | Values found so far were 0 and 1 |
+| 5-bits | SubType2 | Values found so far were 0 and 25 |
+| 4-bits | Index | Has to be parsed as a filename indicator |
+<br>
+The Index value has to be parsed as a filename indicator according to the SubType and SubType2's decimal values. do note that the SubType2 group would fall under the main SubType group.
+
+### SubType 0 group
+
+The following applies when the SubType2 value is 0.
+
+The table below contains a list of index values that correspond to a filename belonging to this SubType2.
+| Index | File Name |
+| --- | --- |
+| 2 | gmap.class |
+| 3 | gmap_str.bin |
+
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+**Filepath:** `` zone/z130/gmap.class ``
+<br>**Filecode:** ``109182978``
+<br>**FileCode in binary:** ``00000110100000100000000000000010``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0010 |
+| 6 | 130 | 0 | 0 | 2 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/gmap_str.bin ``
+<br>**Filecode:** ``109182979``
+<br>**FileCode in binary:** ``00000110100000100000000000000011``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0011 |
+| 6 | 130 | 0 | 0 | 3 |
+| Type | z folder number | SubType | SubType2 | Index |
+
+### SubType 1 group
+
+The following applies when the SubType2 value is 25.
+
+The table below contains a list of index values that correspond to a filename belonging to this SubType2.
+| Index | File Name |
+| --- | --- |
+| 0 | gmap_str_jp.bin |
+| 1 | gmap_str_us.bin |
+| 2 | gmap_str_uk.bin |
+| 3 | gmap_str_it.bin | 
+| 4 | gmap_str_sp.bin | 
+| 5 | gmap_str_fr.bin |
+| 6 | gmap_str_gr.bin |
+<br>
