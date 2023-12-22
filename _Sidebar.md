@@ -21,4 +21,3 @@
 
 * Research
    * [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-algorithm)
-   * [Encryption and Decryption algorithms](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Encryption-and-Decryption-algorithms)
