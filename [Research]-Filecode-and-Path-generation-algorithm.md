@@ -174,6 +174,19 @@ Take a look at a filecode for a file path that belongs to this SubType2:
 #### SubType2 25 group
 The following applies when the SubType2 value is 25.
 
+The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
+| Index | File Name |
+| --- | --- |
+| 0 | string_jp.bin |
+| 1 | string_us.bin |
+| 2 | string_uk.bin |
+| 3 | string_it.bin | 
+| 4 | string_sp.bin | 
+| 5 | string_fr.bin |
+| 6 | string_gr.bin |
+
+For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
 ## zone root folder
 | Value | Info | Description |
 | --- | --- | --- |
