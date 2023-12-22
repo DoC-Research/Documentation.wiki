@@ -136,6 +136,36 @@ The table below contains a list of index values that correspond to a filename be
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
 
+**Filepath:** `` event/scene/ev0100/scr000.class ``
+<br>**Filecode:** ``201736192``
+<br>**FileCode in binary:** ``00001100000001100100000000000000``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 000001100100 | 0000 | 00000 | 000 |
+| 12 | 100 | 0 | 0 | 0 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/scene/ev0100/scr001.class ``
+<br>**Filecode:** ``201736193``
+<br>**FileCode in binary:** ``00001100000001100100000000000001``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 000001100100 | 0000 | 00000 | 001 |
+| 12 | 100 | 0 | 0 | 1 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/scene/ev0100/scr002.class ``
+<br>**Filecode:** ``201736194``
+<br>**FileCode in binary:** ``00001100000001100100000000000010``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 000001100100 | 0000 | 00000 | 010 |
+| 12 | 100 | 0 | 0 | 2 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
 #### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a scr008.class file.
 | Index | File Name |
@@ -172,6 +202,35 @@ The table below contains a list of index values that correspond to a filename be
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
 
+**Filepath:** `` event/scene/ev2014/string.bin ``
+<br>**Filecode:** ``209641728``
+<br>**FileCode in binary:** ``00001100011111101110000100000000``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 00000 | 000 |
+| 12 | 2014 | 1 | 0 | 0 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/scene/ev2014/string01.bin ``
+<br>**Filecode:** ``209576193``
+<br>**FileCode in binary:** ``00001100011111011110000100000001``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 00000 | 001 |
+| 12 | 2014 | 1 | 0 | 1 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/scene/ev2014/string02.bin ``
+<br>**Filecode:** ``209576194``
+<br>**FileCode in binary:** ``00001100011111011110000100000010``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 00000 | 010 |
+| 12 | 2014 | 1 | 0 | 2 |
+| Type | ev folder number | SubType | SubType2 | Index |
+
 #### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a string08.bin file.
 | Index | File Name |
@@ -204,6 +263,36 @@ The table below contains a list of index values that correspond to a filename be
 | 6 | string_gr.bin |
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+**Filepath:** `` event/locale/ev2014/string_jp.bin ``
+<br>**Filecode:** ``209576392``
+<br>**FileCode in binary:** ``00001100011111011110000111001000``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 11001 | 000 |
+| 12 | 2014 | 1 | 25 | 0 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/locale/ev2014/string_us.bin ``
+<br>**Filecode:** ``209576393``
+<br>**FileCode in binary:** ``00001100011111011110000111001001``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 11001 | 001 |
+| 12 | 2014 | 1 | 25 | 1 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` event/locale/ev2014/string_uk.bin ``
+<br>**Filecode:** ``209576394``
+<br>**FileCode in binary:** ``00001100011111011110000111001010``
+| 8-bits | 12-bits | 4-bits | 5-bits | 3-bits |
+| --- | --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0001 | 11001 | 010 |
+| 12 | 2014 | 1 | 25 | 2 |
+| Type | ev folder number | SubType | SubType2 | Index |
+<br>
 
 ## zone root folder
 | Value | Info | Description |
