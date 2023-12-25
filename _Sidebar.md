@@ -20,4 +20,4 @@
    * [Rebuilding Game iso with modified files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files)
 
 * Research
-   * [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-algorithm)
+   * [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic)
