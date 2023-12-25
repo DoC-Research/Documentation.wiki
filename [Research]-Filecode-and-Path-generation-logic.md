@@ -2,7 +2,7 @@ The Filecode is a uint32 value that is present in the filelist for each file pac
 
 For most of the files, there won't be a virtual path given in the filelist and so its important to generate the path with just the filecode. there is a file.txt file inside the KEL.DAT archive that contains all of the file paths inside the data folder. these paths in this text file can be used a reference or starting point to generate the virtual path. do note that the International Japan version of the game's archive does not have this particular text file. 
 
-# Path Generation algorithm
+# Path Generation logic
 The algorithm works by first getting the 32bit binary form of the filecode and parses the bits in specific amounts to get some decimal values. these values hold all of the necessary info by which the virtual path is generated at runtime by the game. 
 
 The amount of bits required to get a specific decimal value can vary depending on which root folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the main root folder of the file. anything after that is subject to change according to the sub folders or the file type.
