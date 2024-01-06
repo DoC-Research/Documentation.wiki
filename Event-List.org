@@ -1,7 +1,76 @@
-Example: "`ev0100`" corresponds to Kalm in Chapter 1, "Sea of Flames". Class files for the scenes and events in Ch1 can thus be found in the `data\event\scene\ev0100` folder, assuming you've generated the entire filepath.
+Example: "`ev0100`" corresponds to Kalm in Chapter 1, "Sea of Flames". Class files for the scenes and events in Ch1 can thus be found in the `data\event\scene\ev0100` folder, assuming you've generated the entire filepath. Not all event strings have their own dedicated folder.
 
 When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which corresponds to the string "ev0100".
 
-|one|two|three|
+|event string|zone|Area/Scene|
 |---+---+-----|
-|four|five|six|
+|ev0001|   |Two test sounds for intro FMVs. Never actually visited, I think.|
+|ev0100|128|Kalm|
+|ev0180|181|Rosso in Edge|
+|ev0200|130|Wastelands|
+|ev0300|131|Edge|
+|ev0400|183|Shinra Manor flashback (Ch4-1, Ch5-4, Ch6-1, Ch9-5, between Ch10-3 & Ch10-4, Ch11-1)|
+|ev0410|197|Shalua's Research Lab Event (Ch4-1, Vincent wakes up)|
+|ev0460|134|WRO HQ|
+|ev0480|184|Ch4-1, Deepground, Shelke and Azul. Ch12-1-1, after Lucrecia flashbacks.|
+|ev0500|136|Shinra Manor|
+|ev0520|185|Lucrecia's grotto, "Chronicles of Yore".|
+|ev0550|148|Ch5-1. Turk Vincent and Lucrecia meet for the first time. Ch5-4. Hojo, Lucrecia and Vincent convo.|
+|ev0570|151|Ch5-1. Sewers|
+|ev0600|186|Ch6-1. Shadowfox with Yuffie.|
+|ev0620|133|Ch6-2. Mountain path, bridge to WRO|
+|ev0630|187|Ch6-1. Reeve in WRO, speaking to Yuffie and Vincent.|
+|ev0650|150|Ch6-3, Ch6-4. WRO in ruins.|
+|ev0700|137|Ch7.Cid's airship, The Shera (first half)|
+|ev0720|   |Clean JP voice clips of Lucrecia speaking, Cosmos FMV.|
+|ev0730|189|Cid's airship, The Shera (second half)|
+|ev0740|   |Yuffie clean JP voice clip used for Midgar Assault FMV.|
+|ev0750|139|Midgar Train Graveyard|
+|ev0760|140|Central Complex (Midgar Central Tower)|
+|ev0770|149|The Shera, sickbay|
+|ev0780|138|Ch7-2, Tsviets in waiting at the Shinra Building.|
+|ev0800|141|Shinra Building|
+|ev0820|190|The Shera, Nero vs Shelke|
+|ev0850|153|Elevator to Deepground.|
+|ev0900|142|Deepground 1|
+|ev0910|154|Deepground 2|
+|ev0920|159|Deepground 2 Latter Half|
+|ev0950|146|Forgotten Tears. Shelke and Shalua, between Ch10-3 and Ch10-4.|
+|ev0990|155|Shelke in the laboratory, Ch11-1.|
+|ev1000|143|Mako Reactor 0|
+|ev1010|191|Weiss Throne Room, Nero's Oblivion|
+|ev1060|193|Ch12-1-1. "We did it!" Weiss throne room.|
+|ev1100|194|Shelke in laboratory. Ch11-5, Ch12-1-1.|
+|ev1110|   |Shelke/Lucrecia speaking to Vincent. JP voice clips.|
+|ev1120|195|Lucrecia's descent. Ch12-1-1 flashbacks.|
+|ev1150|144|Above Midgar|
+|ev1160|199|Ch12-1-1. Chaos Vincent at the Shinra Building. Retrieves Shelke.|
+|ev1170|145|Inside Omega|
+|ev1180|156|Omega Upper Region|
+|ev1200|152|Mako Reactor 0, Cait Sith section|
+|ev1300|147|Lucrecia's cave. Ch4-1, Ch6-1, Ch12-1-1. More instances may exist.|
+|ev1400|135|The tree. Shelke flashback, Ch10-3 (Ch10-4). Ch6-4, picnic. Ch12-1-1, Lucrecia and Vincent.|
+|ev1700|157|Omega Weiss, Crystal Feelers & Omega Coccon|
+|ev1710|160|Omega Weiss, final battle|
+|ev1800|196|"THE END" screen.|
+|ev2000|132|Event Viewer, post-original. (Briefly in 2001 when making selections or exiting FMVs).|
+|ev2001|   |When I got sent back to title screen after "THE END" screen. Intermediate in Extra Features. No specific zone.|
+|ev2002|   ||
+|ev2010|122|Extra Features|
+|ev2011|125|Sound Gallery|
+|ev2012|124|Art Gallery|
+|ev2013|121|Character Viewer|
+|ev2014|123|Extra Missions|
+|ev2015|   |Event Folder Number for all the extra missions, regardless of zone.|
+|ev2030|129|Tutorial Mode|
+|ev2046|217|Officer-East and Argento instructing the player.|
+|ev2090|249|Ending credits, online mode|
+|ev2100|240|Antecedents. Scene 1, Scene 5|
+|ev2110|241|Antecedents. Scene 1 (Shelke walking)|
+|ev2120|242|Antecedents. Scene 1, Scene 2, Scene 3, Scene 4, Scene 7, Scene 8, Scene 9, Scene 10|
+|ev2130|243|Antecedents. Scene 2, Shelke and Argento. Scene 9, Shelke and Restrictor.|
+|ev2140|244|Antecedents. Scene 4|
+|ev2150|241|Antecedents. Scene 6|
+|ev2160|246|Antecedents. Scene 7|
+|ev2170|247|Antecedents. Scene 8|
+|ev2180|248|Antecedents. Scene 10, Scene 11, Scene 12, Scene 13|
