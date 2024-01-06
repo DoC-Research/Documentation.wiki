@@ -11,7 +11,6 @@ Character models and miscellaneous objects are identified by their own strings. 
 |w***|Weapons|
 
 ** Enemies
-
 |String ID|Name|Description|
 |---+---+-----|
 |e000|Weiss|Weiss the Immaculate (Ch11-5).|	
@@ -118,7 +117,6 @@ Character models and miscellaneous objects are identified by their own strings. 
 
 
 ** Miscellaneous Objects
-
 |String ID|Name|Description|
 |---+---+-----|
 |g000|Shelke's SND Helmet||
@@ -207,4 +205,44 @@ Character models and miscellaneous objects are identified by their own strings. 
 |g094|White Capsule||
 
 ** Weapon parts for menu
+|String ID|Name|Description|
+|---+---+-----|
+|m000|Handgun Frame|Cerberus.|
+|m001|Rifle Frame||
+|m002|Machine Gun Frame||
+|m003|Short Barrel||
+|m004|Normal Barrel||
+|m005|Long Barrel||
+|m006|Scope|Sniper Scope.|
+|m007|Cerberus Relief|Untextured.|
+|m008|Cerberus Relief|Textured.|
+|m009|Option Cross|Linked to gun.|
+|m010|Rapid Fire/Manaheart Option|Linked to gun.|
+|m011|Gravity Floater Option|Linked to gun.|
+|m012|Materia Booster Option|Linked to gun.|
+|m013|Auto Scope||
+|m014|Death Penalty||
+|m015|Option|Untextured.|
+|m016|Option Accessory 2|Untextured.|
+|m017|Power Cross|Untextured.|
+|m018|Guard Relief/Limit Breaker|Untextured.|
+|m019|S Adjuster|Red but mostly untextured.|
+|m020|M Adjuster|Yellow but mostly untextured.|
+|m021|L Adjuster|Blue but mostly untextured.|
+|m022|Silencer|Untextured.|
+|m023|Silencer|Yellow but mostly untextured.|
+|m024|Fire Materia|Untextured.|
+|m025|Blizzard Materia|Untextured.|
+|m026|Thunder Materia|Untextured.|
+|m027|Cure Materia|Untextured.|
+|m028|Yellow Materia|Untextured. Different shade of yellow from Thunder.|
+|m029|Purple Materia|Untextured.|
+|m030|Black Materia|Untextured.|
+|m100|Online Handgun Frame||
+|m200|All Vincent's equipment||
+|m300|All Online Soldier equipment|Death Penalty included as unused piece.|
+|m400|All Turk Vincent's equipment||
 
+**Allies
+|String ID|Name|Description|
+|---+---+-----|
