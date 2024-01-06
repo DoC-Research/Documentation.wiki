@@ -4,11 +4,11 @@ When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which 
 
 |event string|zone|Chapter/Other|Description|
 |---+---+-----+------|
-|ev0001|   ||Two test sounds for intro FMVs. Never actually visited, I think.|
-|ev0100|128|Ch1|Kalm|
-|ev0180|181|Ch1|Rosso in Edge|
-|ev0200|130|Ch2|Wastelands|
-|ev0300|131|Ch3|Edge|
+|ev0001|   ||Two test sounds for intro FMVs.|
+|ev0100|128|Ch1|Kalm.|
+|ev0180|181|Ch1|Rosso in Edge. Rosso's introduction.|
+|ev0200|130|Ch2|Wastelands.|
+|ev0300|131|Ch3|Edge.|
 |ev0400|183|Various|Shinra Manor flashbacks (Ch4-1, Ch5-4, Ch6-1, Ch9-5, between Ch10-3 & Ch10-4, Ch11-1).|
 |ev0410|197|Ch4-1|Shalua's Research Lab Event. Vincent wakes up.|
 |ev0460|134|Ch4|WRO HQ.|
@@ -61,7 +61,7 @@ When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which 
 |ev2012|124|Extra Features|Art Gallery.|
 |ev2013|121|Extra Features|Character Viewer.|
 |ev2014|123|Extra Features|Extra Missions.|
-|ev2015|   |Extra Features|Event Folder Number for all the extra missions, regardless of zone.|
+|ev2015|   |Extra Features|Event number for all the extra missions.|
 |ev2030|129|Tutorial|Tutorial Mode.|
 |ev2046|217|Online|Officer-East and Argento instructing the player.|
 |ev2090|249|Online|Ending credits, online mode.|
