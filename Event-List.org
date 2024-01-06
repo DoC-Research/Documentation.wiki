@@ -4,6 +4,8 @@ When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which 
 
 /Note/: This Event List does not take into consideration the Beta Version, SLPM-68016.
 
+This table sometimes divide chapters into sections based on the checkpoint menu in-game. Keep in mind the game itself does not use this number convention for "sub-chapters". For assistance in reading the chapter numbers, see this image.
+
 |event string|zone|Chapter/Other|Description|
 |---+---+-----+------|
 |ev0001|   ||Two test sounds for intro FMVs.|
