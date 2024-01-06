@@ -1,4 +1,4 @@
-This is the main archive file that contains all of the game's data files. the archive has a paired FILELIST.BIN file that contains all of the necessary information for each file within the archive. the FILELIST file structure is the only thing that you would need to know if you want to unpack or repack the files from the KEL.DAT file and so only the structs for the filelist is given here.
+This is the main archive file that contains all of the game's data files. The archive has a paired FILELIST.BIN file that contains all of the necessary information for each file within the archive. The FILELIST file structure is the only thing that you would need to know if you want to unpack or repack the files from the KEL.DAT file and so only the structs for the filelist is given here.
 
 #### Filelist Header section
 | Offset | Size | Type | Description |
@@ -14,7 +14,7 @@ This is the main archive file that contains all of the game's data files. the ar
 | 0x4 | 0x2 | UInt16 | Chunk number in which the file's path string is stored |
 | 0x6 | 0x2 | UInt16 | Position of the file path string in the chunk |
 
-The filecode contains information that determines how the game is supposed to parse the file. this code contains information that determine which root folder a file belongs too, the file type, the subfolder number, and the index of the file inside a folder. the filecode is important to determine the paths for files that do not have the virtual file path in the chunk. for more information on the filecode, please refer to the [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-algorithm) page.
+The filecode contains information that determines how the game is supposed to parse the file. this code contains information that determine which root folder a file belongs too, the file type, the subfolder number, and the index of the file inside a folder. The filecode is important to determine the paths for files that do not have the virtual file path in the chunk. For more information on the filecode, please refer to the [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-algorithm) page.
 
 #### Chunk Info section
 | Offset | Size | Type | Description |
@@ -38,6 +38,6 @@ The ```:``` is used to separate the data into multiple parts.
 | 0x1C5B | Compressed file size | Size of the file when its zlib compressed, this is the size of the file when stored in the archive |
 | data/etc/kelerr.bin | Virtual file path | The virtual file path string, most of file info strings will not have this data  |
 
-The files inside the KEL.DAT archive are compressed with zlib compression while few of the files aren't compressed. if the uncompressed and the compressed values given in the info string is similar, then that file is not compressed in the archive. 
+The files inside the KEL.DAT archive are compressed with zlib compression while few of the files aren't compressed. If the uncompressed and the compressed values given in the info string is similar, then that file is not compressed in the archive. 
 
-When rebuilding the archive, you have to ensure that the position at which you are placing a file, is divisible by 0x800. if the position isn't divisible, then add some null bytes till the next closest divisible by 0x800 position.
+When rebuilding the archive, you have to ensure that the position at which you are placing a file, is divisible by 0x800. If the position isn't divisible, then add some null bytes till the next closest divisible by 0x800 position.
