@@ -243,6 +243,64 @@ Character models and miscellaneous objects are identified by their own strings. 
 |m300|All Online Soldier equipment|Death Penalty included as unused piece.|
 |m400|All Turk Vincent's equipment||
 
-**Allies
+** Allies
+|String ID|Name|Description|
+|---+---+-----|
+|n000|Reeve Tuesti||
+|n001|Mysterious Ninja|Yuffie in moogle cloak.|
+|n002|Yuffie Kisaragi||
+|n003|Cid Highwind||
+|n004|Cait Sith|Both for cutscenes and gameplay.|
+|n005|Reeve doll|Whiskers face.|
+|n012|Shelke|Low-resolution face.|
+|n013|Shelke|High-resolution face.|
+|n014|Shalua Rui|High-resolution face.|
+|n015|Lucrecia|Grotto version.|
+|n016|Lucrecia|Scientist.|
+|n017|WRO, Male||
+|n018|WRO, Female|Headgear type 1.|
+|n020|WRO, Female|Headgear type 2.|
+|n021|WRO Male, Bald||
+|n022|WRO Male, Cap||
+|n023|Kalm Resident, Male 1||
+|n024|Kalm Resident, Female 1||
+|n025|Kalm Resident, Male 2||
+|n026|Kalm Resident, Female 2|Aka Rio's Mother.|
+|n027|Kalm Resident, Boy 1||
+|n028|Kalm Resident, Girl 1|Aka Rio.|
+|n029|Kalm Resident, Male 3||
+|n030|Kalm Resident, Female 3||
+|n031|Kalm Resident, Male 4|Possibly unused.
+|n032|Kalm Resident, Female 4||
+|n033|Kalm Resident, Boy 2||
+|n034|Kalm Resident, Girl 2||
+|n035|WRO Male, Bald, Beret||
+|n036|Reeve|Low-resolution face.|
+|n037|Yuffie|Low-resolution face.|
+|n038|Shalua Rui|Low-resolution face.|
+|n039|Lucrecia|Low-resolution face.|
+|n040|Grimoire||
+|n041|Shalua Rui, Child||
+|n042|WRO, Male||
+|n043|WRO Male, Cap||
+|n044|WRO Male, Bald||
+|n045|WRO Male, Bald, Cap||
+|n051|Shalua Rui, robotic arm exposed|No lab coat. Used for Shalua's death scene when robot arm contracts.|
+|n055|Shalui Rui, robotic arm detached|Shalua in a coma, at rest on the Shera.|
+|n056|WRO Female, No Hat|Similar to n018.|
+|n057|WRO Female, Hat|Chapter 8, Lieutenant.|
+|n058|Edge Survivor, Boy||
+|n059|Rio's Mother, Red Color|For visor cutscene.|
+|n060|Rio, Green Color|For visor cutscene.|
+|n112|Shelke|Low-resolution face. Based on n012. Used in Ch1-4, office battle.|
+|n126|Kalm Resident, Female 2|Based on n026, Rio's mother. Unknown if used.|
+|n128|Kalm Resident, Girl 1|Based on n028, Rio. Unknown if used.|
+
+** Online Player Character
+|String ID|Name|Description|
+|---+---+-----|
+|o099|Online Player Character||
+
+** Player Character, Single Player
 |String ID|Name|Description|
 |---+---+-----|
