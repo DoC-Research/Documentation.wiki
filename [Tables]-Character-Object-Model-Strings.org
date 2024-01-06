@@ -95,7 +95,7 @@ Character models and miscellaneous objects are identified by their own strings. 
 |e093|DG NPC, Black Mage, Male||
 |e094|Argento||
 |e095|Male Soldier|Untextured.|
-|e096|Female Officer||Officer-West.|
+|e096|Female Officer|Officer-West.|
 |e097|Female Researcher|Example: Este-D.|
 |e098|DG NPC, Female, green officer-type uniform.||
 |e100|DG NPC, Black Mage, Female||
