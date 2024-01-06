@@ -13,7 +13,7 @@ Character models and miscellaneous objects are identified by their own strings. 
 ** Enemies
 |String ID|Name|Description|
 |---+---+-----|
-|e000|Weiss|Weiss the Immaculate (Ch11-5).|	
+|e000|Weiss|Weiss the Immaculate Ch11-5.|	
 |e001|Azul||
 |e002|Arch Azul||
 |e003|Rosso||
