@@ -304,3 +304,19 @@ Character models and miscellaneous objects are identified by their own strings. 
 ** Player Character, Single Player
 |String ID|Name|Description|
 |---+---+-----|
+|p000|Vincent|Main gameplay model. Low-resolution face.|
+|p001|Galian Beast||
+|p002|Chaos|Cutscene model. High-resolution face.|
+|p005|Vincent|High-resolution face.|				
+|p007|Chaos|Gameplay model.|
+|p009|Turk Vincent|Cutscene model.|
+|p010|Turk Vincent|Cutscene model. Confirmed for Ch12 scene, Turk Vincent inside glass chamber.|
+|p012|Vincent|Gameplay model on the Shera, Ch7.|
+|p013|Turk Vincent|Gameplay model.|
+|p014|Vincent Purple 1|Ch1-1 scene before gameplay initiates.|
+|p015|Vincent Purple 2|Ch1-3 scene before first Dragonfly battle.|
+|p100|Vincent Valentine|Low-resolution face. Context unknown.|
+|p200|Vincent Valentine|Used in z011, "Test 2" area.|
+|p201|Galian Beast|Context unknown.|
+|p207|Chaos|Gameplay model. Context unknown.|
+|p213|Turk Vincent|Gameplay model. Context unknown. Eye blinking not included in texture file.|
