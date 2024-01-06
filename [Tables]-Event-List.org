@@ -1,10 +1,10 @@
-Example: "`ev0100`" corresponds to Kalm in Chapter 1, "Sea of Flames". Class files for the scenes and events in Ch1 can thus be found in the `data\event\scene\ev0100` folder, assuming you've generated the entire filepath. Not all event strings have their own dedicated folder.
+Example: *ev0100* corresponds to Kalm in Chapter 1, "Sea of Flames". Class files for the scenes and events in Ch1 can thus be found in the *data\event\scene\ev0100* folder, assuming you've generated the entire filepath. Not all event strings have their own dedicated folder.
 
 When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which corresponds to the string "ev0100".
 
 /Note/: This Event List does not take into consideration the Beta Version, SLPM-68016.
 
-This table sometimes divide chapters into sections based on the checkpoint menu in-game. Keep in mind the game itself does not use this number convention for "sub-chapters". For assistance in reading the chapter numbers, see this image.
+This table sometimes divide chapters into sections based on the checkpoint menu in-game. Keep in mind the game itself does not use this number convention for "sub-chapters". For assistance in reading the chapter numbers, ![see this image](https://github.com/DoC-Research/Documentation/assets/83067853/ce89401b-e2ee-442b-a5c7-0ead199beea2).
 
 |event string|zone|Chapter/Other|Description|
 |---+---+-----+------|
