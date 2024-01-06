@@ -79,4 +79,4 @@ This table sometimes divide chapters into sections based on the checkpoint menu 
 |ev2170|247|Online|Antecedents. Scene 8.|
 |ev2180|248|Online|Antecedents. Scene 10, 11, 12 and 13.|
 
-With the exception of the Beta Version, event folders beyond ev2030 only exist in DCFFVII International, SLPM-66629, the Japanese re-release of the game.
+Not counting the Beta version, ev2046 and ev2100 onward only exist in DCFFVII International, SLPM-66629, the Japanese re-release of the game.
