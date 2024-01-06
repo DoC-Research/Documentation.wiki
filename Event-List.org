@@ -2,6 +2,8 @@ Example: "`ev0100`" corresponds to Kalm in Chapter 1, "Sea of Flames". Class fil
 
 When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which corresponds to the string "ev0100".
 
+/Note/: This Event List does not take into consideration the Beta Version, SLPM-68016.
+
 |event string|zone|Chapter/Other|Description|
 |---+---+-----+------|
 |ev0001|   ||Two test sounds for intro FMVs.|
@@ -75,4 +77,4 @@ When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which 
 |ev2170|247|Online|Antecedents. Scene 8.|
 |ev2180|248|Online|Antecedents. Scene 10, 11, 12 and 13.|
 
-
+Event folders "ev2046" and onward only exist in DCFFVII International, SLPM-66629, the Japanese re-release of the game.
