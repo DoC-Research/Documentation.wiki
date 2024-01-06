@@ -34,9 +34,9 @@ When roaming Kalm in Ch1 a specific 4-byte integer is set to value "100", which 
 |ev0800|141|Ch9|Shinra Building.|
 |ev0820|190|Ch9-1|The Shera, Nero vs Shelke.|
 |ev0850|153|Ch9-5|Elevator to Deepground.|
-|ev0900|142|Ch10|Deepground 1.|
-|ev0910|154|Ch10|Deepground 2.|
-|ev0920|159|Ch10|Deepground 2 Latter Half.|
+|ev0900|142|Ch10|Deepground 1. Ch10-1, Ch10-2.|
+|ev0910|154|Ch10|Deepground 2. Ch10-3.|
+|ev0920|159|Ch10|Deepground 2 Latter Half. Ch10-4 & Ch10-5.|
 |ev0950|146|Ch10|Forgotten Tears. Shelke and Shalua. Between Ch10-3 and Ch10-4.|
 |ev0990|155|Ch11|Shelke in the laboratory.|
 |ev1000|143|Ch11|Mako Reactor 0.|
