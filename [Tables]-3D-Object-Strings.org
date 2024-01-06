@@ -25,7 +25,7 @@ Character models and miscellaneous objects are identified by their own strings. 
 |e008|Hojo||
 |e009|Hojo||
 |e011|Omega Cocoon||
-|e012|Omega Weiss (FULL)||
+|e012|Omega Weiss|Weiss fused with bio-mechanical entity Omega. Final battle.|
 |e013|Omega Cocoon|Improper texturing.|
 |e014|Heavy Armored Soldier|Ch3-4 boss.|
 |e015|Deepground Sergeant||
