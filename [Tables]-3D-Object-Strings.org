@@ -119,4 +119,92 @@ Character models and miscellaneous objects are identified by their own strings. 
 
 ** Miscellaneous Objects
 
+|String ID|Name|Description|
+|---+---+-----|
+|g000|Shelke's SND Helmet||
+|g001|Moogle Doll||
+|g002|Handgun Simple (WRO)|Shalua's gun & Reeve's gun.|
+|g003|Hojo's gun|Handgun, two-barrel.|
+|g005|Reeve Bazooka|Used in chapter 4.|
+|g006|Protomateria|Unused model, dark blue/purple.|
+|g007|Regular materia|Unused.|
+|g008|Yuffie's Shuriken||
+|g011|Picnic Basket||
+|g012|Shadowfox||
+|g013|Cerberus Gun|For cutscenes, independent of gameplay equipment)|
+|g015|Bag of ice|Used by Yuffie to calm her motion sickness.|
+|g018|Vincent's Cellphone||
+|g019|Item Case|High-resolution version of model.|
+|g020|Handgun Bullets|High-resolution version of model.|
+|g021|Gold Ingots|High-resolution version of model.|
+|g022|Item Bag|High-resolution version of model.|
+|g023|Mine, Red||
+|g024|Jukebox Shop||
+|g025|Omega Report|Floppy disc, low-resolution.|
+|g026|Shadowfox Interior||
+|g027|Metal Net, Floor/Ceiling|See chapter 9.|
+|g028|Block|Rosso descends with this when she dies.|
+|g029|Metal Railing, crooked|Unused. Context unknown.|
+|g030|Metal Door 1|Shalua's goodbye, right door from Shalua's perspective.|
+|g031|Metal Door 2|Shalua's goodbye, left door from Shalua's perspective.|
+|g032|Steering Wheel|For the Shera airship.|
+|g033|Metal string and hook|See chapter 1 Dragonfly. Lowers Deepground soldiers onto the field.|
+|g034|Shelke's Cellphone||
+|g035|Curved Door, WRO HQ 1||
+|g036|Curved Door, WRO HQ 2||
+|g037|One-time bomb|Vincent shoots this one next to Azul in Ch4. This bomb might be an "intrusion system trap", as described in unused audio.|
+|g038|Item Case|Common gameplay model.|
+|g039|Handgun Bullets|Common gameplay model.|
+|g040|Gold Ingots|Common gameplay model.|
+|g041|Item Bag|Common gameplay model.|
+|g042|Brown Sheet|Ch6, Yuffie shedding moogle outfit.|
+|g043|DG Container|For transporting captured innocents.|
+|g044|Shadowfox Ver2||
+|g045|Arm of Omega|Ch5 mako pool cutscene.|
+|g046|Wastelands Bridge Parts 1|Cutscene-only model.|
+|g047|Wastelands Bridge Parts 2|Cutscene-only model.|
+|g048|EM Barrier Base|The standard metal base for EM barriers.|
+|g050|Large Ground Mine, Yellow|See chapter 5.|
+|g051|Yellow mine/switch.||
+|g052|Large Ground Mine, Purple||
+|g053|Green Ground Trigger|Used in EM44 "Deepground". Shooting these trigger the e078 walls.|
+|g054|Memory Capsule||
+|g056|Base, Grey|Online mode only.|
+|g057|Cardkey|High-resolution version of model.|
+|g058|Cardkey|Common gameplay model.|
+|g060|Omega Report Floppy Disc|High-resolution version of model.|
+|g061|Deepground Files|High-resolution version of model. Unused.|
+|g062|Rusty Keys|Keys dropped by boy in Ch3-2 if abducted.|
+|g063|Deepground Files|Used version of model. See Ch9-3 and Ch9-4.|	
+|g064|Rock Type 1|Propelled towards Vincent in Ch11-6 scene.|
+|g065|Rock Type 2|Propelled towards Vincent in Ch11-6 scene.|
+|g066|Sword of Omega Weiss||
+|g067|Rifle Bullets||
+|g068|Machine Gun Bullets||
+|g069|Base, Blue-White|Online mode only.|
+|g070|Base, Red-White|Online mode only.|
+|g071|Purple Cerberus|See also p014 & p015 for purple Vincent. Ch1-1 and Ch1-3.|	
+|g072|Moogle Doll, Green| Ch1-2 visor cutscene.|
+|g073|Death Penalty Bullets||
+|g074|Grenade|Online mode only.|
+|g075|S-Mine||
+|g076|Flag Station, Blue|Online mode only.|
+|g077|Flag Station, Red|Online mode only.|
+|g078|Flag, Blue|Online mode only.|
+|g079|Flag, Red|Online mode only.|
+|g080|Handgun, Online Mode|Online mode only.|
+|g081|Mako Capsule|Online mode only.|
+|g082|G Report||
+|g083|Midgar Sector 0|See Online Mode Scene 1.|
+|g084|Baton|Held by the Officers in the online mode.|
+|g087|Weiss's Throne|Online mode only.|
+|g088|Pillars Sealing Nero|Online mode only.|
+|g089|Mini EX Medal||
+|g090|Gigas EX Medal||
+|g091|EM Barrier base, red||
+|g092|Green Capsule||
+|g093|Purple Capsule||
+|g094|White Capsule||
+
+** Weapon parts for menu
 
