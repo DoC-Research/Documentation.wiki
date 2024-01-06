@@ -1,0 +1,122 @@
+Character models and miscellaneous objects are identified by their own strings. This string consists of one lower-case letter followed by three digits. Gaps in the number sequence are intentional as these strings are not valid.
+
+
+
+|e***|Enemies|
+|g***|Miscellaneous objects|
+|m***|Weapon parts for menu|
+|n***|Allies|
+|o***|Playable Character Online Mode|
+|p***|Player Character|
+|w***|Weapons|
+
+** Enemies
+
+|string|name|description|
+|---+---+-----|
+|e000|Weiss|Weiss the Immaculate (Ch11-5).|	
+|e001|Azul||
+|e002|Arch Azul||
+|e003|Rosso||
+|e004|Arachnero||
+|e005|Phalanxphere|Arachnero's homing laser rod(s).|
+|e006|Nero||
+|e007|Nero|Nero the Sable Ch10-5. Gorgonero Ch11-4.|
+|e008|Hojo||
+|e009|Hojo||
+|e011|Omega Cocoon||
+|e012|Omega Weiss (FULL)||||
+|e013|Omega Cocoon|Improper texturing.|
+|e014|Heavy Armored Soldier|Ch3-4 boss.|
+|e015|Deepground Sergeant||
+|e017|Deepground Elite||
+|e019|Crimson Hound||
+|e020|Dual Horn||
+|e023|Dragonfly||
+|e024|Dragonfly GL|Chapter 1 end-boss.|||
+|e025|Black Widow||
+|e026|Twin Sentry||
+|e027|Deepground Soldier Male|Standard DG soldier.|
+|e028|Deepground Sniper||
+|e029|Hoverbike|For Pegasus Riders.|
+|e030|Deepground Beast||
+|e031|Deepground Soldier Male|Pegasus Rider.|
+|e035|Shrike||
+|e036|Deepground Commander||
+|e037|SOLDIER||
+|e038|Bizarre Bug||
+|e039|Guard Hound||
+|e040|Epiolnis||
+|e041|Sahagin||
+|e042|Red Saucer||
+|e043|Gargoyle
+|e045|Aerial Mine||
+|e046|Bull Head||
+|e047|Sweeper||
+|e048|Deepground Soldier Female||
+|e049|Weiss||
+|e050|Azul||
+|e052|Rosso||
+|e054|Nero||
+|e055|Nero|Arms free, long arm belts sticking out.|
+|e056|Cargo Crate|White, destructible box.|
+|e057|Explosive Drum Can||
+|e060|Heavy Armored Soldier B||
+|e061|Heavy Armored Soldier S||
+|e062|Dragonfly|Only for Ch6, choppers #1-#14. The final, high-HP chopper is e023.|
+|e063|Deepground Soldier Male||
+|e064|Omega Bud||
+|e065|Omega Leaf||
+|e066|Weiss|Weiss Empowered (Ch11-6)|
+|e067|Turks|Can show up at end of Tutorial Mode.|
+|e068|Arachnero|Untextured.|
+|e069|Cactuar||
+|e070|Turks Training Robot||
+|e071|SOLDIER Class Robot||
+|e072|Crystal Feeler||
+|e073|Omega Weiss|Human form.|
+|e074|Omega Weiss|Human form.|
+|e075|Wooden box|Not destructible.|
+|e076|Rusty Drum Can|Typically not destructible.|
+|e077|Blue cords attaching Weiss to Omega||
+|e078|Blue Wall|Omega Weiss can spawn these blue walls.|
+|e081|Hojo|Shaded face|
+|e082|Hojo|Shaded face|
+|e083|Restrictor|Uncloaked, glowing battle form. Not glowing in US version.|
+|e084|Restrictor|Cloaked.|
+|e085|Restrictor|Uncloaked, not glowing.|
+|e086|Restrictor|Wide cloak. Fully rendered model underneath cloak.|
+|e087|Usher||
+|e088|SOLDIER|Antecedents Scene 1, only for the SOLDIER whose sword breaks in half.|
+|e089|Restrictor, wide cloak|Antecedents, Scene 2. Fully rendered model underneath cloak.|
+|e090|Officer, Male|Example: Officer-East|
+|e091|Male Researcher||
+|e092|DG NPC, Male, Officer-type uniform, green.||
+|e093|DG NPC, Black Mage, Male||
+|e094|Argento||
+|e095|Male Soldier|Untextured.|
+|e096|Female Officer||Officer-West.|
+|e097|Female Researcher|Example: Este-D.|
+|e098|DG NPC, Female, green officer-type uniform.||
+|e100|DG NPC, Black Mage, Female||
+|e102|Deepground Soldier|Indigo. Used in EM17, EM19 and online missions.|
+|e103|Beginner's Machine||
+|e104|Argento|Antecedents. Scene 2.|
+|e105|Deepground Sergeant|Indigo.|
+|e106|Deepground Sniper|Indigo.|
+|e107|Deepground Beast|Indigo. Used in EM17.|
+|e108|Deepground Commander|Indigo|
+|e109|Deepground Soldier Female|Indigo|
+|e110|Sweeper Ver2||
+|e112|Bull Head, Red|Online mode.|
+|e113|Yellow Saucer|Online mode.|
+|e114|Blue Saucer|Online mode.|
+|e121|Red Box|Found in Extra Missions.|
+|e122|Nero's Darkness Orb||
+|e127|DG Soldier Male||
+|e130|DG Beast||
+
+
+** Miscellaneous Objects
+
+
