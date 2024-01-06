@@ -33,7 +33,7 @@ Character models and miscellaneous objects are identified by their own strings. 
 |e019|Crimson Hound||
 |e020|Dual Horn||
 |e023|Dragonfly||
-|e024|Dragonfly GL|Chapter 1 end-boss.||
+|e024|Dragonfly GL|Chapter 1 end-boss.|
 |e025|Black Widow||
 |e026|Twin Sentry||
 |e027|Deepground Soldier Male|Standard DG soldier.|
