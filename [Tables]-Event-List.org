@@ -59,7 +59,7 @@ This table sometimes divide chapters into sections based on the checkpoint menu 
 |ev1800|196||"THE END" screen.|
 |ev2000|132|Event Viewer|Post-Original version. Not used in JP Original.|
 |ev2001|   ||Intermediate event in Extra Features and after "THE END" screen.|
-|ev2002|   |||
+|ev2002|   ||Plays sfx se_0444, Cait Sith Game Over voice clip.|
 |ev2010|122|Extra Features|Extra Features.|
 |ev2011|125|Extra Features|Sound Gallery.|
 |ev2012|124|Extra Features|Art Gallery.|
