@@ -58,7 +58,7 @@ This table sometimes divide chapters into sections based on the checkpoint menu 
 |ev1710|160|Ch12-2|Omega Weiss. Final battle.|
 |ev1800|196||"THE END" screen.|
 |ev2000|132|Event Viewer|Zone is 158 in JP Original.|
-|ev2001|   ||Intermediate event in Extra Features and after "THE END" screen.|
+|ev2001|   ||Loads Event Viewer, Extra Features etc. Acts as intermediary step.|
 |ev2002|   ||Plays sfx se_0444, Cait Sith Game Over voice clip.|
 |ev2010|122|Extra Features|Extra Features.|
 |ev2011|125|Extra Features|Sound Gallery.|
