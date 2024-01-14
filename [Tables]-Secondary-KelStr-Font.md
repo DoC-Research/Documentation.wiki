@@ -1,7 +1,7 @@
 Portions of the text found in KelStr files employ a unique symbol table. Each string that make up this unique font text is always preceded by the bytes `24 26`. Commonly the font is used for menu options.
 
 *The byte `00` marks the end of a string.
-| Byte Value | Symbol |
+| Byte Hex Value | Symbol |
 | --- | --- |
 |00|NULL*|
 |01|NULL|
