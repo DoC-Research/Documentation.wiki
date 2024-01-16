@@ -14,7 +14,7 @@ This is the main archive file that contains all of the game's data files. The ar
 | 0x4 | 0x2 | UInt16 | Chunk number in which the file's path string is stored |
 | 0x6 | 0x2 | UInt16 | Position of the file path string in the chunk |
 
-The filecode contains information that determines how the game is supposed to parse the file. this code contains information that determine which root folder a file belongs too, the file type, the subfolder number, and the index of the file inside a folder. The filecode is important to determine the paths for files that do not have the virtual file path in the chunk. For more information on the filecode, please refer to the [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-algorithm) page.
+The filecode contains information that determines how the game is supposed to parse the file. this code contains information that determine which root folder a file belongs too, the file type, the subfolder number, and the index of the file inside a folder. The filecode is important to determine the paths for files that do not have the virtual file path in the chunk. For more information on the filecode, please refer to the [Filecode and Path generation algorithm](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic) page.
 
 #### Chunk Info section
 | Offset | Size | Type | Description |
