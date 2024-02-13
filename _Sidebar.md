@@ -4,7 +4,7 @@
    <summary>Archive Formats</summary>
 
    * [KEL.DAT archive](https://github.com/DoC-Research/Documentation/wiki/KEL.DAT-archive)
-   * [FMV archives](https://github.com/DoC-Research/Documentation/wiki/FMV-archives)
+   * [Movie archives](https://github.com/DoC-Research/Documentation/wiki/Movie-archives)
    </details>
 
    <details>
