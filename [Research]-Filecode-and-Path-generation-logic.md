@@ -5,7 +5,7 @@ For most of the files, there won't be a virtual path given in the filelist and s
 # Path Generation logic
 The algorithm works by first getting the 32bit binary form of the filecode and parses the bits in specific amounts to get some decimal values. these values hold all of the necessary info by which the virtual path is generated at runtime by the game. 
 
-The amount of bits required to get a specific decimal value can vary depending on which root folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the main root folder of the file. anything after that is subject to change according to the sub folders or the file type.
+The amount of bits required to get a specific decimal value can vary depending on which root folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the main root folder of the file. anything after that is subject to change according to the sub folders or the file type. do note that the value that determines the main root folder can also be used for other root folders too and in such cases, its necessary to parse the other bits to determine which root folder is used.
 <br><br>As of now only the following directories's filecode parsing info is given in this page:
 - ``movie`` folder files
 - ``event`` folder's text bin and script class files
