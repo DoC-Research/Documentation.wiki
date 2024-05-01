@@ -12,7 +12,7 @@
 * Open the _cdvdgen_ tool from the **CDVD2** folder, select "create a new project" and then "DVD-ROM Master Disc".
 
 
-* Next open the Apache3 tool from the Apache3 folder and open the dirge cereberus iso file via the "File" option in this tool.
+* Next open the Apache3 tool from the **Apache3** folder and open your dirge cereberus iso file via the "File" option in this tool.
 
 
 * A file tree should load inside this tool. right click on the NO_LABEL text (left side) and choose "Extract All". you will then be prompted to select a folder in which the iso data will be extracted. select the folder and click on the ok button.
@@ -26,17 +26,21 @@
 <br>![img](https://raw.githubusercontent.com/DoC-Research/Documentation/main/images/disc_layout_img.png)
 
 
-* Click on the "Layout" button and scroll down the list. ensure that the last two files are the game's ELF file and the SYSTEM.CNF file. the ELF file seen in the image would be the SLUS_214.19 file and the order is top-down. if the order is different, then you can move around the files by clicking on the displayed file and then putting them above or below a file. 
+* Click on the "Layout" button and scroll down the list. ensure that the last two files are the game's ELF file and the SYSTEM.CNF file. the ELF file in the image would be the SLUS_214.19 file and the order is top-down. if the order is different, then you can move around the files by clicking on the displayed file and then putting them above or below a file. 
 <br>![img](https://github.com/DoC-Research/Documentation/blob/main/images/order_of_file_img.png)
 
 
-* Next click on the "Volume" button (top left) and in the Disc Name, write "SLUS  21419". for the Producer name, put "PLAYSTATION". for the Copyright Holder, put "SQUARE ENIX". for License Area, select America or Japan according to your the disc region.
+* Next click on the "Volume" button (top left) and in the Disc Name, write your disc region ID. in this example so far, we are working the NTSC region of the game, so I would put "SLUS  21419". this has to match with the ELF file name but shouldn't contain the _ and the dot before the last two digits.
+
+* For the Producer name, put "PLAYSTATION" and for the Copyright Holder, put "SQUARE ENIX". 
+
+* In the License Area, select America or Japan according to your the disc region.
 
 
-* After doing all of the above, click on "File" and select "Export iml file". save the file in a folder of your choice.
+* After doing all of the above, click on "File" and select "Export iml file". save this iml file in a folder of your choice.
 
 
 * Now in Apache3, open the "File" option, select "Create" and then select "ISO from iml file".
 
 
-* Select the iml file via `...` button in the "IML File Source" and after selecting the file, click on "Start". you will be prompted to select a location, where you want to save the new iso file. select a folder of your choice and the iso building process will begin. once its done, you will get a new iso image file containing your modified files.
+* Select the iml file we had saved, via `...` button in the "IML File Source" and after selecting the file, click on "Start". you will be prompted to select a location, where you want to save the new iso file and so select a folder of your choice. the iso building process will begin and once its complete, you will get a new iso image file containing your modified files.
