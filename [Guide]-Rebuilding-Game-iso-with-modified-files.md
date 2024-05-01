@@ -12,7 +12,7 @@
 * Open the _cdvdgen_ tool from the **CDVD2** folder, select "create a new project" and then "DVD-ROM Master Disc".
 
 
-* Next open the Apache3 tool from the **Apache3** folder and open your dirge cereberus iso file via the "File" option in this tool.
+* Next open the _Apache3_ tool from the **Apache3** folder and open your dirge cereberus iso file via the "File" option in this tool.
 
 
 * A file tree should load inside this tool. right click on the NO_LABEL text (left side) and choose "Extract All". you will then be prompted to select a folder in which the iso data will be extracted. select the folder and click on the ok button.
