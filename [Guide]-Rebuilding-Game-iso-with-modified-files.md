@@ -22,11 +22,13 @@
 * After the extraction is complete, you can now edit or modify any of the game data in the extracted iso folder.
 
 
-* Once you are ready to build a iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area. this would create the disc's file tree and it should be as seen in this image.
+* Once you are ready to build a iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area.
+<br>This would create the disc's file tree and it should be as seen in this image.
 <br>![img](https://raw.githubusercontent.com/DoC-Research/Documentation/main/images/disc_layout_img.png)
 
 
-* Click on the "Layout" button and scroll down the list. ensure that the last two files are the game's ELF file and the SYSTEM.CNF file. the ELF file in the image would be the SLUS_214.19 file and the order is top-down. if the order is different, then you can move around the files by clicking on the displayed file and then putting them above or below a file. 
+* Click on the "Layout" button and scroll down the list. ensure that the last two files are the game's ELF file and the SYSTEM.CNF file. 
+<br>The ELF file in the image would be the SLUS_214.19 file and the order is top-down. if the order is different, then you can move around the files by clicking on the displayed file and then putting them above or below a file. 
 <br>![img](https://github.com/DoC-Research/Documentation/blob/main/images/order_of_file_img.png)
 
 
