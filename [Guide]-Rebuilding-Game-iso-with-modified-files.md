@@ -15,11 +15,11 @@
 
 * After the extraction is complete, you can now edit or modify any of the game data in the extracted iso folder.
 
-* Once you are ready to build a iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area. this would create the disc's file tree and it should be as seen in the image below.
+* Once you are ready to build a iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area. this would create the disc's file tree and it should be as seen in this image.
 ![Disc Layout](https://raw.githubusercontent.com/DoC-Research/Documentation/main/images/disc_layout_img.png)
 
 * Click on the "Layout" button and scroll down the list. ensure that the last two files are the SLUS_214.19 and SYSTEM.CNF (top down order see the image below). if the order is different then you can move around the files by clicking on the displayed file and then putting them above or below a file.
-![Disc Layout](https://raw.githubusercontent.com/DoC-Research/Documentation/main/images/order_of_file_img.png)
+![File Order](https://github.com/DoC-Research/Documentation/blob/main/images/order_of_file_img.png)
 
 * Next click on the "Volume" button (top left) and in the Disc Name, write "SLUS  21419". for the Producer name, put "PLAYSTATION". for the Copyright Holder, put "SQUARE ENIX". for License Area, select America or Japan according to your the disc region.
 
