@@ -14,7 +14,7 @@
    </details>
 
 * Guides
-   * [Unpacking and repacking KEL.DAT archive](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Unpacking-and-repacking-KEL.DAT-archive)   
+   * [Unpacking and repacking KEL.DAT archive](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Unpacking-and-repacking-KEL.DAT-file)   
    * [Unpacking and repacking FMV archive files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Unpacking-and-repacking-FMV-archive-files)
    * [Rebuilding Game iso with modified files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files)
 
