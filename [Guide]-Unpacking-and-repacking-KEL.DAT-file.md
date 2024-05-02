@@ -1,20 +1,20 @@
-* Download the latest release of WhiteBinTools 7z file from here:
+1. Download the latest release of WhiteBinTools 7z file from here:
 <br>https://github.com/Surihix/WhiteBinTools/releases
 
 
-* Right click on the downloaded 7z file and select properties. then in the bottom of the properties window, untick the Unblock checkbox and click on the Ok button.
+2. Right click on the downloaded 7z file and select properties. then in the bottom of the properties window, untick the Unblock checkbox and click on the Ok button.
 
 
-* Now extract this 7z file with winrar or 7zip software and you will get the WhiteBinTools program
+3. Now extract this 7z file with winrar or 7zip software and you will get the WhiteBinTools program
 
 
-* Dump the files stored in your Dirge of Cerberus iso file, to a new empty folder on your PC. optionally you can use Apache3 tool and follow the fifth and sixth steps mentioned in this [guide](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files). the Apache3 tool is included in the _**ps2_iso_rebuild_tools.7z**_ file linked in that guide above.
+4. Dump the files stored in your Dirge of Cerberus iso file, to a new empty folder on your PC. optionally you can use Apache3 tool and follow the fifth and sixth steps mentioned in this [guide](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files). the Apache3 tool is included in the _**ps2_iso_rebuild_tools.7z**_ file linked in that guide above.
 
 
-* Among the dumped iso files, locate "FILELIST.BIN" and "KEL.DAT" files and copy/move them to a new folder.
+5. Among the dumped iso files, locate "FILELIST.BIN" and "KEL.DAT" files and copy/move them to a new folder.
 
 
-* Copy the extracted WhiteBinTools program into this same folder.
+6. Copy the extracted WhiteBinTools program into this same folder.
 
 <br>
 
