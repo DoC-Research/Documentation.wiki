@@ -22,7 +22,7 @@
 7. After the extraction is complete, you can now edit or modify any of the game data in the extracted iso folder.
 
 
-8. Once you are ready to build a iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area.
+8. Once you are ready to build a new iso file, go back to cdvdgen and in the "Directory" button (top left, will be already selected) drag n drop all the files and the folder from the extracted iso folder into the empty right area.
 <br>This would create the disc's file tree and it should be as seen in this image.
 <br>![img](https://raw.githubusercontent.com/DoC-Research/Documentation/main/images/disc_layout_img.png)
 
