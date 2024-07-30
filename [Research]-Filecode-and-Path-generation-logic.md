@@ -313,10 +313,34 @@ The following applies when the SubType2 value is 0.
 The table below contains a list of index values that correspond to a filename belonging to this SubType2 group.
 | Index | File Name |
 | --- | --- |
+| 0 | zone.cnf |
+| 1 | bzd.bin |
 | 2 | gmap.class |
 | 3 | gmap_str.bin |
+| 4 | brd.bin |
+| 5 | sep.bin |
+| 6 | shp.bin |
+| 8 | sdb.bin |
 
 For understanding this better, take a look at how some of the filecodes for the file paths are parsed below:
+
+**Filepath:** `` zone/z130/zone.cnf ``
+<br>**FileCode in binary:** ``00000110100000100000000000000000``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0000 |
+| 6 | 130 | 0 | 0 | 0 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/bzd.bin ``
+<br>**FileCode in binary:** ``00000110100000100000000000000001``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0001 |
+| 6 | 130 | 0 | 0 | 1 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
 
 **Filepath:** `` zone/z130/gmap.class ``
 <br>**Filecode:** ``109182978``
@@ -335,6 +359,42 @@ For understanding this better, take a look at how some of the filecodes for the 
 | --- | --- | --- | --- | --- |
 | 00000110 | 10000010 | 0000000 | 00000 | 0011 |
 | 6 | 130 | 0 | 0 | 3 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/brd.bin ``
+<br>**FileCode in binary:** ``00000110100000100000000000000100``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0100 |
+| 6 | 130 | 0 | 0 | 4 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/sound/sep.bin ``
+<br>**FileCode in binary:** ``00000110100000100000000000000101``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0101 |
+| 6 | 130 | 0 | 0 | 5 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/shp.bin ``
+<br>**FileCode in binary:** ``00000110100000100000000000000110``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 0110 |
+| 6 | 130 | 0 | 0 | 6 |
+| Type | z folder number | SubType | SubType2 | Index |
+<br>
+
+**Filepath:** `` zone/z130/sdb.bin ``
+<br>**FileCode in binary:** ``00000110100000100000000000001000``
+| 8-bits | 8-bits | 7-bits | 5-bits | 4-bits |
+| --- | --- | --- | --- | --- |
+| 00000110 | 10000010 | 0000000 | 00000 | 1000 |
+| 6 | 130 | 0 | 0 | 8 |
 | Type | z folder number | SubType | SubType2 | Index |
 
 #### SubType2 - 2 group
