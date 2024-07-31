@@ -11,10 +11,15 @@ The amount of bits required to get a specific decimal value can vary depending o
 - ``event`` folder's text bin and script class files
 - ``zone`` folder's text bin and script class files
 
-## movie root folder
+## Page navigation links
+- [movie](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#movie)
+- [event](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#event)
+- [zone](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#zone)
+
+## movie
 | Value | Info | Description |
 | --- | --- | --- |
-| 8-bits | Type | Root folder value is 5, for all files inside this folder | 
+| 8-bits | Type | Folder value is 5 for all files inside this folder | 
 | 4-bits | SubType | Can be 0, 1 or 2 values |
 
 The remaining bits after the SubType bits will have to be parsed in a specific order according to the SubType's decimal value.
@@ -106,10 +111,10 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 5 | 2 | 34 | 2 |
 | Type | SubType | Folder Number | Index |
 
-## event root folder
+## event
 | Value | Info | Description |
 | --- | --- | --- |
-| 8-bits | Type | Root folder value is 12, for all files inside this folder | 
+| 8-bits | Type | Folder value is 12 for all files inside this folder | 
 | 12-bits | ev folder number | The ev folder's number where the file is present |
 | 4-bits | SubType | Values found so far were 0, 1, 2 and 4 |
 <br>
@@ -353,10 +358,10 @@ As there can be varying number of files belonging to this group, there is only o
 | 12 | 2014 | 4 | 100 |
 | Type | ev folder number | SubType | FileName number |
 
-## zone root folder
+## zone
 | Value | Info | Description |
 | --- | --- | --- |
-| 8-bits | Type | Root folder value is 6, for all files inside this folder | 
+| 8-bits | Type | Folder value is 6 for all files inside this folder | 
 | 8-bits | z folder number | The z folder's number where the file is present |
 | 7-bits | SubType | Value found so far was 0 |
 | 5-bits | SubType2 | Values found so far were 0 and 2 |
