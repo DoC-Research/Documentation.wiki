@@ -111,13 +111,22 @@ For understanding this better, take a look at how some of the filecodes for the 
 | --- | --- | --- |
 | 8-bits | Type | Root folder value is 12, for all files inside this folder | 
 | 12-bits | ev folder number | The ev folder's number where the file is present |
-| 4-bits | SubType | Values found so far were 0 and 1 |
-| 5-bits | SubType2 | Values found so far were 0, 1 and 25 |
-| 3-bits | Index | Has to be parsed as a filename indicator |
+| 4-bits | SubType | Values found so far were 0, 1, 2 and 4 |
 <br>
-The Index value has to be parsed as a filename indicator according to the SubType2's decimal value. do note that the SubType2 groups would be under the SubType group.
+
+According to the SubType value, the remaining bits from the filecode has to be parsed differently. 
+<br>
 
 ### SubType - 0 group
+
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 0:
+| Value | Info | Description |
+| --- | --- | --- |
+| 5-bits | SubType2 | Values found so far were 0 and 1 |
+| 3-bits | Index | Has to be parsed as a filename indicator |
+
+The Index value has to be parsed as a filename indicator according to the SubType2's value.
+<br>
 
 #### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
@@ -185,6 +194,14 @@ Take a look at a filecode for a file path that belongs to this SubType2:
 
 ### SubType - 1 group
 
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 1:
+| Value | Info | Description |
+| --- | --- | --- |
+| 5-bits | SubType2 | Values found so far were 0, 1 and 25 |
+| 3-bits | Index | Has to be parsed as a filename indicator |
+
+The Index value has to be parsed as a filename indicator according to the SubType2's value.
+<br>
 #### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
 
@@ -292,6 +309,46 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 00001100 | 011111011110 | 0001 | 11001 | 010 |
 | 12 | 2014 | 1 | 25 | 2 |
 | Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
+### SubType - 2 group
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Index | Has to be parsed as a number |
+
+The Index value has to be parsed as a number that will be used along with the filename string ptd###.bin. 
+
+As there can be varying number of files belonging to this group, there is only one example given below. do note that this from a different event folder as the one used in the examples above, do not have this particular file.
+
+**Filepath:** `` event/scene/ev0180/ptd010.bin ``
+<br>**Filecode:** ``202064394``
+<br>**FileCode in binary:** ``00001100000010110100001000001010``
+| 8-bits | 12-bits | 4-bits | 8-bits |
+| --- | --- | --- | --- |
+| 00001100 | 000010110100 | 0010 | 00001010 |
+| 12 | 180 | 2 | 10 |
+| Type | ev folder number | SubType | FileName number |
+<br>
+
+### SubType - 4 group
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Index | Has to be parsed as a number |
+
+The Index value has to be parsed as a number that will be used along with the filename string evm###.bin. 
+
+As there can be varying number of files belonging to this group, there is only one example given below.
+
+**Filepath:** `` data/event/scene/ev2014/evm100.rfd ``
+<br>**Filecode:** ``209577060``
+<br>**FileCode in binary:** ``00001100011111011110010001100100``
+| 8-bits | 12-bits | 4-bits | 8-bits |
+| --- | --- | --- | --- |
+| 00001100 | 011111011110 | 0100 | 01100100 |
+| 12 | 2014 | 4 | 100 |
+| Type | ev folder number | SubType | FileName number |
 <br>
 
 ## zone root folder
