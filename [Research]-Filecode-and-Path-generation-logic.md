@@ -118,7 +118,6 @@ According to the SubType value, the remaining bits from the filecode has to be p
 <br>
 
 ### SubType - 0 group
-
 The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 0:
 | Value | Info | Description |
 | --- | --- | --- |
@@ -126,7 +125,6 @@ The following parsing order has to be applied to the remaining bits from the fil
 | 3-bits | Index | Has to be parsed as a filename indicator |
 
 The Index value has to be parsed as a filename indicator according to the SubType2's value.
-<br>
 
 #### SubType2 - 0 group
 The following applies when the SubType2 value is 0.
@@ -173,7 +171,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 00001100 | 000001100100 | 0000 | 00000 | 010 |
 | 12 | 100 | 0 | 0 | 2 |
 | Type | ev folder number | SubType | SubType2 | Index |
-<br>
+
 
 #### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a scr008.class file.
@@ -191,9 +189,10 @@ Take a look at a filecode for a file path that belongs to this SubType2:
 | 00001100 | 000001100100 | 0000 | 00001 | 000 |
 | 12 | 100 | 0 | 1 | 0 |
 | Type | ev folder number | SubType | SubType2 | Index |
+<br>
+
 
 ### SubType - 1 group
-
 The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 1:
 | Value | Info | Description |
 | --- | --- | --- |
@@ -248,6 +247,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | 12 | 2014 | 1 | 0 | 2 |
 | Type | ev folder number | SubType | SubType2 | Index |
 
+
 #### SubType2 - 1 group
 The following applies when the SubType2 value is 1. this SubType2 value occurs if there is a string08.bin file.
 | Index | File Name |
@@ -264,6 +264,7 @@ Take a look at a filecode for a file path that belongs to this SubType2:
 | 00001100 | 011111011110 | 0001 | 00001 | 000 |
 | 12 | 2014 | 1 | 1 | 0 |
 | Type | ev folder number | SubType | SubType2 | Index |
+
 
 #### SubType2 - 25 group
 The following applies when the SubType2 value is 25.
@@ -311,6 +312,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | Type | ev folder number | SubType | SubType2 | Index |
 <br>
 
+
 ### SubType - 2 group
 The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
 | Value | Info | Description |
@@ -331,6 +333,7 @@ As there can be varying number of files belonging to this group, there is only o
 | Type | ev folder number | SubType | FileName number |
 <br>
 
+
 ### SubType - 4 group
 The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
 | Value | Info | Description |
@@ -349,7 +352,6 @@ As there can be varying number of files belonging to this group, there is only o
 | 00001100 | 011111011110 | 0100 | 01100100 |
 | 12 | 2014 | 4 | 100 |
 | Type | ev folder number | SubType | FileName number |
-<br>
 
 ## zone root folder
 | Value | Info | Description |
