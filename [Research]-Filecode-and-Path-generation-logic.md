@@ -116,7 +116,7 @@ For understanding this better, take a look at how some of the filecodes for the 
 | --- | --- | --- |
 | 8-bits | Type | Folder value is 12 for all files inside this folder | 
 | 12-bits | ev folder number | The ev folder's number where the file is present |
-| 4-bits | SubType | Values found so far were 0, 1, 2 and 4 |
+| 4-bits | SubType | Values found so far were 0, 1, 2, 4, 8 and 9 |
 <br>
 
 According to the SubType value, the remaining bits from the filecode has to be parsed differently. 
@@ -318,15 +318,19 @@ For understanding this better, take a look at how some of the filecodes for the 
 <br>
 
 
-### SubType - 2 group
+### SubType - 2
+The files belonging to this subtype, begins with the name `ptd` along with a number and a `.bin` extension.
+
 The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
 | Value | Info | Description |
 | --- | --- | --- |
 | 8-bits | Index | Has to be parsed as a number |
 
-The Index value has to be parsed as a number that will be used along with the filename string ptd###.bin. 
+The Index value has to be parsed as a number that will be used along with the filename string `ptd###.bin`. 
 
-As there can be varying number of files belonging to this group, there is only one example given below. do note that this from a different event folder as the one used in the examples above, do not have this particular file.
+As there can be varying number of `ptd###.bin` files, there is only one example given below. do note that this from a different event folder as the one used in the examples above, do not have this particular file.
+
+Take a look at how the filecode for the file path is parsed:
 
 **Filepath:** `` event/scene/ev0180/ptd010.bin ``
 <br>**Filecode:** ``202064394``
@@ -339,15 +343,19 @@ As there can be varying number of files belonging to this group, there is only o
 <br>
 
 
-### SubType - 4 group
-The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 2:
+### SubType - 4
+The files belonging to this subtype, begins with the name `evm` along with a number and a `.rfd` extension.
+
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 4:
 | Value | Info | Description |
 | --- | --- | --- |
 | 8-bits | Index | Has to be parsed as a number |
 
-The Index value has to be parsed as a number that will be used along with the filename string evm###.bin. 
+The Index value has to be parsed as a number that will be used along with the filename string `evm###.rfd`. 
 
-As there can be varying number of files belonging to this group, there is only one example given below.
+As there can be varying number of `evm###.rfd` files, there is only one example given below.
+
+Take a look at how the filecode for the file path is parsed:
 
 **Filepath:** `` data/event/scene/ev2014/evm100.rfd ``
 <br>**Filecode:** ``209577060``
@@ -357,6 +365,52 @@ As there can be varying number of files belonging to this group, there is only o
 | 00001100 | 011111011110 | 0100 | 01100100 |
 | 12 | 2014 | 4 | 100 |
 | Type | ev folder number | SubType | FileName number |
+<br>
+
+
+### SubType - 8
+The files belonging to this subtype would have the name `sep.bin`
+
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 8:
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Index | Has to be 0 |
+
+The Index value has to be 0. 
+
+Take a look at how the filecode for the file path is parsed:
+
+**Filepath:** `` data/event/scene/ev2014/sep.bin ``
+<br>**Filecode:** ``209577984``
+<br>**FileCode in binary:** ``00001100011111011110100000000000``
+| 8-bits | 12-bits | 4-bits | 8-bits |
+| --- | --- | --- | --- |
+| 00001100 | 011111011110 | 1000 | 00000000 |
+| 12 | 2014 | 8 | 0 |
+| Type | ev folder number | SubType | Index |
+<br>
+
+
+### SubType - 9
+The files belonging to this subtype would have the name `evtvib.bin`
+
+The following parsing order has to be applied to the remaining bits from the filecode if the SubType value is 9:
+| Value | Info | Description |
+| --- | --- | --- |
+| 8-bits | Index | Has to be 0 |
+
+The Index value has to be 0. do note that the example give below uses a different event folder as the one used in the examples above, do not have this particular file.
+
+Take a look at how the filecode for the file path is parsed:
+
+**Filepath:** `` data/event/scene/ev0180/evtvib.bin ``
+<br>**Filecode:** ``202066176``
+<br>**FileCode in binary:** ``00001100000010110100100100000000``
+| 8-bits | 12-bits | 4-bits | 8-bits |
+| --- | --- | --- | --- |
+| 00001100 | 000010110100 | 1001 | 00000000 |
+| 12 | 180 | 9 | 0 |
+| Type | ev folder number | SubType | Index |
 
 ## zone
 | Value | Info | Description |
