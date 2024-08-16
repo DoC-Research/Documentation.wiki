@@ -1,17 +1,19 @@
+Warning: Page will be rewritten as the data provided is not in a proper readable format
+
 The Filecode is a uint32 value that is present in the filelist for each file packed in the KEL.DAT archive. whenever the game tries to load a file, the code is read from the filelist to generate the virtual path of the file. with the filecode, the game is able to determine the file's root folder name, the subfolder name, the file type and the index of the file when present in the subfolder.
 
-For most of the files, there won't be a virtual path given in the filelist and so its important to generate the path with just the filecode. there is a file.txt file inside the KEL.DAT archive that contains all of the file paths inside the data folder. these paths in this text file can be used a reference or starting point to generate the virtual path. do note that the International Japan version of the game's archive does not have this particular text file. 
+For most of the files, there won't be a virtual path given in the filelist and so its important to generate the path with just the filecode. there is a file.txt file inside the KEL.DAT archive that contains all of the file paths inside the data folder. these paths in this text file can be used a reference or starting point to generate the virtual path. do note that the International Japan version or the (JORG version) of the game's archive does not have this particular text file. 
 
 # Path Generation logic
 The algorithm works by first getting the 32bit binary form of the filecode and parses the bits in specific amounts to get some decimal values. these values hold all of the necessary info by which the virtual path is generated at runtime by the game. 
 
-The amount of bits required to get a specific decimal value can vary depending on which root folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the main root folder of the file. anything after that is subject to change according to the sub folders or the file type. do note that the value that determines the main root folder can also be used for other root folders too and in such cases, its necessary to parse the other bits to determine which root folder is used.
+The amount of bits required to get a specific decimal value can vary depending on which folder or subfolder the file belongs to or according to the file type. the only thing that is constant in the filecode's binary is the starting 8 bits which will give a value that determines the load category of the file. anything after that is subject to change according to the sub folders or the file type or the filename.
 <br><br>As of now only the following directories's filecode parsing info is given in this page:
 - ``movie`` folder files
 - ``event`` folder's text bin and script class files
 - ``zone`` folder's text bin and script class files
 
-## Page navigation links
+## Page navigation
 - [movie](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#movie)
 - [event](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#event)
 - [zone](https://github.com/DoC-Research/Documentation/wiki/%5BResearch%5D-Filecode-and-Path-generation-logic#zone)
