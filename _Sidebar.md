@@ -15,6 +15,7 @@
 
 * Guides
    * [Unpacking and repacking KEL.DAT file](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Unpacking-and-repacking-KEL.DAT-file)   
+   * [Generating Paths for files inside the noPath folder](https://github.com/DoC-Research/Documentation/wiki/Generating-Paths-for-files-inside-the-noPath-folder)
    * [Unpacking and repacking FMV archive files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Unpacking-and-repacking-FMV-archive-files)
    * [Rebuilding Game iso with modified files](https://github.com/DoC-Research/Documentation/wiki/%5BGuide%5D-Rebuilding-Game-iso-with-modified-files)
 
