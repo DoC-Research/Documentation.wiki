@@ -8,5 +8,5 @@ This small program (linked below), can generate the filepaths for all of these n
 - Download the program, DoCPathsGenerator, from here:
 <br>https://github.com/Surihix/DoCPathsGenerator
 
-- The instructions for using the generator program can be found in the link below. if you have already unpacked the KEL.DAT file, then you can directly follow the generator program's instructions:
+- The instructions for using the generator program can be found in the link below. if you have already unpacked the KEL.DAT file, then follow just the generator program's instructions:
 <br>https://github.com/Surihix/DoCPathsGenerator/blob/master/Docs/ToolUsage.md
