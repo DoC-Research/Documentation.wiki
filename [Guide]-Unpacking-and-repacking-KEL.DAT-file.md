@@ -20,7 +20,7 @@
 
 ### Unpacking
 * Open a terminal in the folder where you copied the WhiteBinTools program and run the program with the following arguments:
-<br>``WhiteBinTools -ff13 -u "FILELIST.BIN" "KEL.DAT"``
+<br>``WhiteBinTools -ff131 -u "FILELIST.BIN" "KEL.DAT"``
 
 
 * This should begin unpacking the files from the KEL.DAT file into a "_KEL.DAT" folder and once its done unpacking, you will get a "Finished unpacking" message on the terminal.
