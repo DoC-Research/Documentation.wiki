@@ -28,7 +28,7 @@
 
 ### Repacking
 * In the same folder where you have the WhiteBinTools program, the unpacked "_KEL.DAT" folder and the "FILELIST.BIN" file, run the WhiteBinTools program with the following arguments:
-<br>``WhiteBinTools -ff13 -r "FILELIST.BIN" "_KEL.DAT"``
+<br>``WhiteBinTools -ff131 -r "FILELIST.BIN" "_KEL.DAT"``
 
 
 * This should begin repacking the files from the "_KEL.DAT" folder into a new "KEL.DAT" file and once its done repacking, you will get a "Finished repacking" message on the terminal.
