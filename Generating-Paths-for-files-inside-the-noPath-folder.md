@@ -5,8 +5,8 @@ For most of the files, there won't be a virtual path given in the filelist and s
 # Path Generation
 This small program (linked below), can generate the filepaths for all of these noPath files and this is achieved by using the filecode heavily to determine the correct virtual path that the game would use at runtime, when loading from the filelist.
 
-- Download the program, DoCPathsGenerator, from here:
-<br>https://github.com/Surihix/DoCPathsGenerator
+- Download the latest release of DoCPathsGenerator, from here:
+<br>https://github.com/Surihix/DoCPathsGenerator/releases
 
 - The instructions for using the generator program can be found in the link below. if you have already unpacked the KEL.DAT file, then follow just the generator program's instructions:
 <br>https://github.com/Surihix/DoCPathsGenerator/blob/master/Docs/ToolUsage.md
