@@ -13,7 +13,7 @@ The FILELIST file structure is the only thing that you would need to know if you
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
 | 0x0 | 0x4 | UInt32 | The File Code |
-| 0x4 | 0x2 | UInt16 | Chunk number in which the file's path string is stored |
+| 0x4 | 0x2 | UInt16 | Chunk number in which the file's info string is stored |
 | 0x6 | 0x2 | UInt16 | Position of the file info string in the chunk |
 
 The filecode contains information that determines how the game is supposed to parse the file. this code contains information that determine which root folder a file belongs too, the file type, the subfolder number, and the index of the file inside a folder. please refer to this [page](https://github.com/DoC-Research/Documentation/wiki/Generating-Paths-for-files-inside-the-noPath-folder), for information related to the filecode as well to generate the paths for files, that do not have a virtual path specified in the chunks. 
