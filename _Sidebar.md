@@ -5,7 +5,6 @@
 
    * [KEL.DAT archive](https://github.com/DoC-Research/Documentation/wiki/KEL.DAT-archive)
    * [Movie archives](https://github.com/DoC-Research/Documentation/wiki/Movie-archives)
-   * [RFD and TXD archives](https://github.com/DoC-Research/Documentation/wiki/RFD-and-TXD-archives)
    </details>
 
    <details>
