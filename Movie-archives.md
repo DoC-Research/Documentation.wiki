@@ -17,11 +17,11 @@ The above count value would also indicate the number of Info section offsets pre
 #### Info section
 | Offset | Size | Type | Description |
 | --- | --- | --- | --- |
-| 0x0 | 0x4 | UInt32 | Unknown, ID?? |
+| 0x0 | 0x4 | UInt32 | Hashed Name?? |
 | 0x4 | 0x4 | UInt32 | Movie data start offset, multiply with 0x800 |
 | 0x8 | 0x4 | UInt32 | Movie size |
 | 0x12 | 0x12 | UInt32[3] | Reserved, always null |
-| 0x24 | 0x2 | UInt16 | Multiply Key, used along with initial key values |
+| 0x24 | 0x2 | UInt16 | Multiplication Key, used during decryption |
 | 0x26 | 0x2 | UInt16 | Key 1 |
 | 0x28 | 0x2 | UInt16 | Key 2 |
 | 0x30 | 0x2 | UInt16 | Key 3 |
